@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "norman.sweep",
+  "name": "Sweep",
+  "version": "1.0.0",
+  "author": "norman",
+  "description": "Broom badge for orphaned packages and caches, with a cleanup panel",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Sweep",
+    "description": "Shows reclaimable disk from orphaned packages, pacman cache, and AUR build cache; panel cleans them via polkit",
+    "category": "System",
+    "defaultSection": "center",
+    "allowMultiple": false
+  }
+}
