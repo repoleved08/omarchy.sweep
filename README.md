@@ -77,6 +77,16 @@ omarchy bar move norman.sweep --section center
 The panel rescans every time it opens, and the chip rescans after every
 cleanup and every 15 minutes.
 
+## Removal
+
+```bash
+omarchy plugin disable norman.sweep   # keep files, take it off the bar
+omarchy plugin remove norman.sweep    # delete the plugin entirely
+```
+
+Removing the plugin restores nothing else — it never writes to your shell
+configuration while running, so there is nothing to clean up.
+
 ## Safety notes
 
 - Plugins run unsandboxed inside the Omarchy shell process with your user
