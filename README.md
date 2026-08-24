@@ -48,7 +48,7 @@ All detection commands run unprivileged and read-only.
 From a terminal:
 
 ```bash
-omarchy plugin add https://github.com/<your-user>/omarchy-sweep.git --enable
+omarchy plugin add https://github.com/repoleved08/norman.sweep.git --enable
 ```
 
 You will be asked which bar section to place it in (center is the default).
@@ -57,7 +57,7 @@ The chip appears immediately; no shell restart needed.
 Manual install, if you prefer to review first:
 
 ```bash
-git clone https://github.com/<your-user>/omarchy-sweep.git \
+git clone https://github.com/repoleved08/norman.sweep.git \
   ~/.config/omarchy/plugins/norman.sweep
 omarchy plugin enable norman.sweep
 omarchy bar move norman.sweep --section center
