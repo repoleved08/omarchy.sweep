@@ -7,6 +7,8 @@ and every deletion.
 
 Nothing is deleted automatically. Ever.
 
+![preview](preview.png)
+
 ## What it shows
 
 The bar chip (broom + total) appears in the **center** section of your
